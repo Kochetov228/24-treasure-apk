@@ -158,9 +158,11 @@ public class GaugeView extends View {
         super.onDraw(canvas);
         if (radius <= 0f) return;
 
+        glow.setStyle(Paint.Style.FILL);
         glow.setShader(ambientShader);
         canvas.drawCircle(cx, cy, radius * 1.3f, glow);
         glow.setShader(null);
+        glow.setStyle(Paint.Style.STROKE);
 
         canvas.drawArc(arcRect, START, SWEEP, false, arcBg);
 

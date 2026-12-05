@@ -267,9 +267,7 @@
             android:textColor="@color/accent_dark"
             android:textSize="16sp"
             app:backgroundTint="@color/accent"
-            app:cornerRadius="18dp"
-            app:insetBottom="0dp"
-            app:insetTop="0dp" />
+            app:cornerRadius="18dp" />
 
         <LinearLayout
             android:layout_width="match_parent"
