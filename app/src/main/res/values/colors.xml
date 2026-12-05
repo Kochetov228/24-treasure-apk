@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0A0F13</color>
+    <color name="accent">#35F0C0</color>
+    <color name="accent_dark">#062018</color>
+    <color name="amber">#FFC24B</color>
+    <color name="danger">#FF5A5F</color>
+    <color name="text_primary">#EAFBF5</color>
+    <color name="text_secondary">#7B9A9A</color>
+    <color name="card_bg">#121A21</color>
+    <color name="ic_bg">#0B1418</color>
+</resources>

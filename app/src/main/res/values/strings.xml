@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Металлоискатель</string>
+    <string name="calibrate">Калибровать фон</string>
+    <string name="reset_peak">Сбросить пик</string>
+    <string name="sound">Звук</string>
+    <string name="vibration">Вибрация</string>
+    <string name="sensor_ready">ДАТЧИК</string>
+    <string name="sensor_missing">НЕТ ДАТЧИКА</string>
+    <string name="found">ЦЕЛЬ НАЙДЕНА</string>
+    <string name="hint_default">Калибруйте вдали от металла.\nВедите телефоном медленно и плашмя.\nМагнитный чехол лучше снять.</string>
+</resources>
